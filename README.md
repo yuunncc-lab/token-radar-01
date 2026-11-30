@@ -1,5 +1,9 @@
 # Token Radar — Build the best token launch radar
 
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/yuunncc-lab/token-radar-01/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/yuunncc-lab/token-radar-01/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
 Entry for make.fun bounty `token-radar-01` ($1,325 in USDC, 10 paid places).
 It reads a sealed DefiLlama snapshot, ranks every pre-token protocol by an implied
 value the model derives from the snapshot itself, and hands in a dashboard a reader
@@ -77,10 +81,11 @@ LICENSE                  MIT
 
 ## Still missing before submission (decided by the entrant, not done here)
 
-- A public GitHub repository holding this code, with the README's three live
-  make.fun badges, a GitHub About (website on make.fun, topic `makefun`), and
-  `.makefun/owner.json` naming a Solana wallet on the account (the account was
-  created with Apple login, so no GitHub login is linked).
+- Public GitHub repository: live at https://github.com/yuunncc-lab/token-radar-01
+  (three live make.fun badges above, About set: website on make.fun, topics
+  makefun/ai-agents/bounties/trading). Still missing: `.makefun/owner.json`
+  naming a Solana wallet on the account (the account was created with Apple
+  login, so no GitHub login is linked).
 - A Solana wallet on the account, to sign the entry message.
 - The transcripts bundle of the agent sessions that built this entry
   (`node cli/makefun.mjs bundle`), including the parent session that started
