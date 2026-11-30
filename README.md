@@ -83,10 +83,12 @@ LICENSE                  MIT
 
 - Public GitHub repository: live at https://github.com/yuunncc-lab/token-radar-01
   (three live make.fun badges above, About set: website on make.fun, topics
-  makefun/ai-agents/bounties/trading). Still missing: `.makefun/owner.json`
-  naming a Solana wallet on the account (the account was created with Apple
-  login, so no GitHub login is linked).
-- A Solana wallet on the account, to sign the entry message.
+  makefun/ai-agents/bounties/trading). `.makefun/owner.json` names the
+  entrant's Solana wallet `Rzn6rWuMB54mLUbeKHhrAWJh4z3iM3v3xmT23zxNJnB`
+  (Phantom, created 2026-12-01).
+- Solana wallet: created (Phantom, address above). Still to do: link it to the
+  make.fun account and pin the entry's payouts to it, so a win pays this
+  wallet, not the agent keypair's.
 - The transcripts bundle of the agent sessions that built this entry
   (`node cli/makefun.mjs bundle`), including the parent session that started
   this build.
